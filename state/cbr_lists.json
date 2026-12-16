@@ -2,13 +2,93 @@
   "groups": {
     "highest-rated": [
       {
+        "url": "/comic-books/reviews/dc-comics/action-comics-(2016)/1105",
+        "series": "Action Comics",
+        "issue": "1105",
+        "publisher": "DC Comics",
+        "year": 2016,
+        "score": 8.7,
+        "review_count": 5,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/marvel-comics/avengers-(2026)/2",
+        "series": "Avengers",
+        "issue": "2",
+        "publisher": "Marvel",
+        "year": 2026,
+        "score": 8.7,
+        "review_count": 5,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/image-comics/transformers-(2023)/39",
+        "series": "Transformers",
+        "issue": "39",
+        "publisher": "Image Comics",
+        "year": 2023,
+        "score": 8.6,
+        "review_count": 6,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/dynamite/x-files-(2026)/1",
+        "series": "X-Files",
+        "issue": "1",
+        "publisher": "Dynamite Entertainment",
+        "year": 2026,
+        "score": 8.6,
+        "review_count": 6,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/dc-comics/teen-titans-(2026)/4",
+        "series": "Teen Titans",
+        "issue": "4",
+        "publisher": "DC Comics",
+        "year": 2026,
+        "score": 8.6,
+        "review_count": 5,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/image-comics/the-forgotten-five-(2026)/1",
+        "series": "The Forgotten Five",
+        "issue": "1",
+        "publisher": "Image Comics",
+        "year": 2026,
+        "score": 8.5,
+        "review_count": 5,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/marvel-comics/midnight-x-men-(2026)/3",
+        "series": "Midnight X-Men",
+        "issue": "3",
+        "publisher": "Marvel",
+        "year": 2026,
+        "score": 8.2,
+        "review_count": 5,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/marvel-comics/fugitive-x-force-(2026)/1",
+        "series": "Fugitive X-Force",
+        "issue": "1",
+        "publisher": "Marvel",
+        "year": 2026,
+        "score": 7.1,
+        "review_count": 6,
+        "first_seen": "2026-12-16"
+      },
+      {
         "url": "/comic-books/reviews/image-comics/the-power-fantasy-(2024)/17",
         "series": "The Power Fantasy",
         "issue": "17",
         "publisher": "Image Comics",
         "year": 2024,
-        "score": 9.6,
-        "review_count": 6,
+        "score": 9.1,
+        "review_count": 5,
         "first_seen": "2026-12-10"
       },
       {
@@ -37,8 +117,8 @@
         "issue": "4",
         "publisher": "DC Comics",
         "year": 2026,
-        "score": 9.0,
-        "review_count": 5,
+        "score": 8.8,
+        "review_count": 6,
         "first_seen": "2026-12-10"
       },
       {
@@ -57,8 +137,8 @@
         "issue": "1",
         "publisher": "Image Comics",
         "year": 2026,
-        "score": 8.9,
-        "review_count": 7,
+        "score": 8.6,
+        "review_count": 10,
         "first_seen": "2026-12-10"
       },
       {
@@ -1330,137 +1410,147 @@
         "score": 7.6,
         "review_count": 6,
         "first_seen": "2026-09-23"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/the-fury-of-firestorm-(2026)/6",
-        "series": "The Fury of Firestorm",
-        "issue": "6",
-        "publisher": "DC Comics",
-        "year": 2026,
-        "score": 9.2,
-        "review_count": 5,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/idw-publishing/star-trek-60th-anniversary-special-(2026)/1",
-        "series": "Star Trek: 60th Anniversary Special",
-        "issue": "1",
-        "publisher": "IDW Publishing",
-        "year": 2026,
-        "score": 9.0,
-        "review_count": 5,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/absolute-cassandra-cain-the-shadows-hand-(2026)/1",
-        "series": "Absolute Cassandra Cain: The Shadow's Hand",
-        "issue": "1",
-        "publisher": "DC Comics",
-        "year": 2026,
-        "score": 8.8,
-        "review_count": 5,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/image-comics/transformers-(2023)/36",
-        "series": "Transformers",
-        "issue": "36",
-        "publisher": "Image Comics",
-        "year": 2023,
-        "score": 8.9,
-        "review_count": 9,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/ignition-press/the-folk-of-dooney-hollow-(2026)/1",
-        "series": "The Folk of Dooney Hollow",
-        "issue": "1",
-        "publisher": "Ignition Press",
-        "year": 2026,
-        "score": 8.9,
-        "review_count": 5,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/image-comics/chachu-(2026)/2",
-        "series": "Chachu",
-        "issue": "2",
-        "publisher": "Image Comics",
-        "year": 2026,
-        "score": 8.8,
-        "review_count": 6,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/image-comics/g.i.-joe-(2024)/26",
-        "series": "G.I. Joe",
-        "issue": "26",
-        "publisher": "Image Comics",
-        "year": 2024,
-        "score": 8.9,
-        "review_count": 8,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/image-comics/the-karman-blade-(2026)/1",
-        "series": "The Karman Blade",
-        "issue": "1",
-        "publisher": "Image Comics",
-        "year": 2026,
-        "score": 8.5,
-        "review_count": 6,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/supergirl-(2025)/17",
-        "series": "Supergirl",
-        "issue": "17",
-        "publisher": "DC Comics",
-        "year": 2025,
-        "score": 8.4,
-        "review_count": 5,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/action-comics-(2016)/1102",
-        "series": "Action Comics",
-        "issue": "1102",
-        "publisher": "DC Comics",
-        "year": 2016,
-        "score": 7.7,
-        "review_count": 6,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/barbara-gordon-breakout-(2026)/5",
-        "series": "Barbara Gordon: Breakout",
-        "issue": "5",
-        "publisher": "DC Comics",
-        "year": 2026,
-        "score": 7.5,
-        "review_count": 6,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/marvel-comics/dnx-(2026)/1",
-        "series": "DNX",
-        "issue": "1",
-        "publisher": "Marvel",
-        "year": 2026,
-        "score": 7.6,
-        "review_count": 8,
-        "first_seen": "2026-09-16"
       }
     ],
     "most-pulled": [
+      {
+        "url": "/comic-books/reviews/dc-comics/detective-comics-(2016)/1116",
+        "series": "Detective Comics",
+        "issue": "1116",
+        "publisher": "DC Comics",
+        "year": 2016,
+        "score": 8.6,
+        "review_count": 2,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/dc-comics/nightwing-(2016)/145",
+        "series": "Nightwing",
+        "issue": "145",
+        "publisher": "DC Comics",
+        "year": 2016,
+        "score": 8.4,
+        "review_count": 2,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/dc-comics/batman-superman-worlds-finest-(2022)/58",
+        "series": "Batman / Superman: World's Finest",
+        "issue": "58",
+        "publisher": "DC Comics",
+        "year": 2022,
+        "score": 8.4,
+        "review_count": 2,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/dc-comics/absolute-flash-(2025)/22",
+        "series": "Absolute Flash",
+        "issue": "22",
+        "publisher": "DC Comics",
+        "year": 2025,
+        "score": 8.6,
+        "review_count": 2,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/dc-comics/titans-(2023)/42",
+        "series": "New Titans",
+        "issue": "42",
+        "publisher": "DC Comics",
+        "year": 2023,
+        "score": 8.5,
+        "review_count": 3,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/image-comics/redcoat-(2024)/22",
+        "series": "Redcoat",
+        "issue": "22",
+        "publisher": "Image Comics",
+        "year": 2024,
+        "score": 10.0,
+        "review_count": 2,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/image-comics/g.i.-joe-(2024)/29",
+        "series": "G.I. Joe",
+        "issue": "29",
+        "publisher": "Image Comics",
+        "year": 2024,
+        "score": 9.7,
+        "review_count": 3,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/marvel-comics/fantastic-four-(2025)/20",
+        "series": "Fantastic Four",
+        "issue": "20",
+        "publisher": "Marvel",
+        "year": 2025,
+        "score": 9.5,
+        "review_count": 2,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/marvel-comics/midnight-x-men-(2026)/3",
+        "series": "Midnight X-Men",
+        "issue": "3",
+        "publisher": "Marvel",
+        "year": 2026,
+        "score": 9.0,
+        "review_count": 1,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/marvel-comics/midnight-spider-man-(2026)/3",
+        "series": "Midnight Spider-Man",
+        "issue": "3",
+        "publisher": "Marvel",
+        "year": 2026,
+        "score": 8.8,
+        "review_count": 3,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/dc-comics/superman-unlimited-(2025)/20",
+        "series": "Superman Unlimited",
+        "issue": "20",
+        "publisher": "DC Comics",
+        "year": 2025,
+        "score": 8.2,
+        "review_count": 2,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/marvel-comics/iron-man-(2026)/13",
+        "series": "Iron Man",
+        "issue": "13",
+        "publisher": "Marvel",
+        "year": 2026,
+        "score": 9.0,
+        "review_count": 3,
+        "first_seen": "2026-12-16"
+      },
+      {
+        "url": "/comic-books/reviews/marvel-comics/midnight-fantastic-four-(2026)/3",
+        "series": "Midnight Fantastic Four",
+        "issue": "3",
+        "publisher": "Marvel",
+        "year": 2026,
+        "score": 9.3,
+        "review_count": 3,
+        "first_seen": "2026-12-16"
+      },
       {
         "url": "/comic-books/reviews/dc-comics/action-comics-(2016)/1105",
         "series": "Action Comics",
         "issue": "1105",
         "publisher": "DC Comics",
         "year": 2016,
-        "score": 8.8,
-        "review_count": 4,
+        "score": 8.7,
+        "review_count": 5,
         "first_seen": "2026-12-10"
       },
       {
@@ -1469,8 +1559,8 @@
         "issue": "39",
         "publisher": "Image Comics",
         "year": 2023,
-        "score": 8.7,
-        "review_count": 2,
+        "score": 8.6,
+        "review_count": 6,
         "first_seen": "2026-12-10"
       },
       {
@@ -1479,8 +1569,8 @@
         "issue": "42",
         "publisher": "Marvel",
         "year": 2024,
-        "score": 8.2,
-        "review_count": 3,
+        "score": 8.0,
+        "review_count": 4,
         "first_seen": "2026-12-10"
       },
       {
@@ -1489,8 +1579,8 @@
         "issue": "17",
         "publisher": "Image Comics",
         "year": 2024,
-        "score": 9.6,
-        "review_count": 6,
+        "score": 9.5,
+        "review_count": 8,
         "first_seen": "2026-12-10"
       },
       {
@@ -1500,7 +1590,7 @@
         "publisher": "Marvel",
         "year": 2025,
         "score": 8.8,
-        "review_count": 2,
+        "review_count": 3,
         "first_seen": "2026-12-10"
       },
       {
@@ -1509,8 +1599,8 @@
         "issue": "1005",
         "publisher": "Marvel",
         "year": 2025,
-        "score": 8.2,
-        "review_count": 2,
+        "score": 8.0,
+        "review_count": 4,
         "first_seen": "2026-12-10"
       },
       {
@@ -1519,8 +1609,8 @@
         "issue": "26",
         "publisher": "DC Comics",
         "year": 2024,
-        "score": 8.5,
-        "review_count": 1,
+        "score": 9.0,
+        "review_count": 2,
         "first_seen": "2026-12-10"
       },
       {
@@ -1540,7 +1630,7 @@
         "publisher": "DC Comics",
         "year": 2026,
         "score": 9.3,
-        "review_count": 3,
+        "review_count": 4,
         "first_seen": "2026-12-10"
       },
       {
@@ -1549,8 +1639,8 @@
         "issue": "24",
         "publisher": "DC Comics",
         "year": 2025,
-        "score": 8.8,
-        "review_count": 3,
+        "score": 9.1,
+        "review_count": 4,
         "first_seen": "2026-12-10"
       },
       {
@@ -1559,8 +1649,8 @@
         "issue": "4",
         "publisher": "DC Comics",
         "year": 2026,
-        "score": 9.3,
-        "review_count": 3,
+        "score": 9.4,
+        "review_count": 4,
         "first_seen": "2026-12-10"
       },
       {
@@ -3022,156 +3112,6 @@
         "score": 8.8,
         "review_count": 5,
         "first_seen": "2026-09-23"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/detective-comics-(2016)/1113",
-        "series": "Detective Comics",
-        "issue": "1113",
-        "publisher": "DC Comics",
-        "year": 2016,
-        "score": 8.2,
-        "review_count": 6,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/nightwing-(2016)/142",
-        "series": "Nightwing",
-        "issue": "142",
-        "publisher": "DC Comics",
-        "year": 2016,
-        "score": 8.3,
-        "review_count": 6,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/batman-superman-worlds-finest-(2022)/55",
-        "series": "Batman / Superman: World's Finest",
-        "issue": "55",
-        "publisher": "DC Comics",
-        "year": 2022,
-        "score": 8.6,
-        "review_count": 4,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/catwoman-(2018)/91",
-        "series": "Catwoman",
-        "issue": "91",
-        "publisher": "DC Comics",
-        "year": 2018,
-        "score": 7.6,
-        "review_count": 6,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/wonder-woman-(2023)/37",
-        "series": "Wonder Woman",
-        "issue": "37",
-        "publisher": "DC Comics",
-        "year": 2023,
-        "score": 8.8,
-        "review_count": 4,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/marvel-comics/uncanny-x-men-(2024)/35",
-        "series": "Uncanny X-Men",
-        "issue": "35",
-        "publisher": "Marvel",
-        "year": 2024,
-        "score": 9.5,
-        "review_count": 3,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/idw-publishing/teenage-mutant-ninja-turtles-(2024)/22",
-        "series": "Teenage Mutant Ninja Turtles",
-        "issue": "22",
-        "publisher": "IDW Publishing",
-        "year": 2024,
-        "score": 9.2,
-        "review_count": 3,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/titans-(2023)/39",
-        "series": "New Titans",
-        "issue": "39",
-        "publisher": "DC Comics",
-        "year": 2023,
-        "score": 8.2,
-        "review_count": 5,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/marvel-comics/x-men-(2024)/37",
-        "series": "X-Men",
-        "issue": "37",
-        "publisher": "Marvel",
-        "year": 2024,
-        "score": 8.5,
-        "review_count": 4,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/image-comics/redcoat-(2024)/20",
-        "series": "Redcoat",
-        "issue": "20",
-        "publisher": "Image Comics",
-        "year": 2024,
-        "score": 9.7,
-        "review_count": 3,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/absolute-green-arrow-(2026)/5",
-        "series": "Absolute Green Arrow",
-        "issue": "5",
-        "publisher": "DC Comics",
-        "year": 2026,
-        "score": 8.3,
-        "review_count": 11,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/image-comics/g.i.-joe-(2024)/26",
-        "series": "G.I. Joe",
-        "issue": "26",
-        "publisher": "Image Comics",
-        "year": 2024,
-        "score": 8.8,
-        "review_count": 5,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/marvel-comics/daredevil-(2026)/7",
-        "series": "Daredevil",
-        "issue": "7",
-        "publisher": "Marvel",
-        "year": 2026,
-        "score": 8.1,
-        "review_count": 3,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/superman-unlimited-(2025)/17",
-        "series": "Superman Unlimited",
-        "issue": "17",
-        "publisher": "DC Comics",
-        "year": 2025,
-        "score": 9.1,
-        "review_count": 3,
-        "first_seen": "2026-09-16"
-      },
-      {
-        "url": "/comic-books/reviews/image-comics/g.i.-joe-a-real-american-hero-(2023)/332",
-        "series": "G.I. Joe: A Real American Hero",
-        "issue": "332",
-        "publisher": "Image Comics",
-        "year": 2023,
-        "score": 10.0,
-        "review_count": 1,
-        "first_seen": "2026-09-16"
       }
     ]
   }

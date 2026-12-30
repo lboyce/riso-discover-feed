@@ -2,6 +2,56 @@
   "groups": {
     "highest-rated": [
       {
+        "url": "/comic-books/reviews/dc-comics/absolute-wonder-woman-(2024)/27",
+        "series": "Absolute Wonder Woman",
+        "issue": "27",
+        "publisher": "DC Comics",
+        "year": 2024,
+        "score": 9.6,
+        "review_count": 7,
+        "first_seen": "2026-12-30"
+      },
+      {
+        "url": "/comic-books/reviews/image-comics/universal-monsters-the-bride-of-frankenstein-lives-(2026)/3",
+        "series": "Universal Monsters: The Bride of Frankenstein Lives",
+        "issue": "3",
+        "publisher": "Image Comics",
+        "year": 2026,
+        "score": 9.3,
+        "review_count": 5,
+        "first_seen": "2026-12-30"
+      },
+      {
+        "url": "/comic-books/reviews/marvel-comics/daredevil-(2026)/10",
+        "series": "Daredevil",
+        "issue": "10",
+        "publisher": "Marvel",
+        "year": 2026,
+        "score": 8.7,
+        "review_count": 5,
+        "first_seen": "2026-12-30"
+      },
+      {
+        "url": "/comic-books/reviews/dc-comics/superman-(2023)/45",
+        "series": "Superman",
+        "issue": "45",
+        "publisher": "DC Comics",
+        "year": 2023,
+        "score": 8.7,
+        "review_count": 5,
+        "first_seen": "2026-12-30"
+      },
+      {
+        "url": "/comic-books/reviews/dc-comics/zatanna-(2026)/9",
+        "series": "Zatanna",
+        "issue": "9",
+        "publisher": "DC Comics",
+        "year": 2026,
+        "score": 8.6,
+        "review_count": 6,
+        "first_seen": "2026-12-30"
+      },
+      {
         "url": "/comic-books/reviews/image-comics/g.i.-joe-(2024)/29",
         "series": "G.I. Joe",
         "issue": "29",
@@ -17,8 +67,8 @@
         "issue": "1",
         "publisher": "Marvel",
         "year": 2026,
-        "score": 9.2,
-        "review_count": 5,
+        "score": 9.1,
+        "review_count": 7,
         "first_seen": "2026-12-23"
       },
       {
@@ -137,8 +187,8 @@
         "issue": "40",
         "publisher": "DC Comics",
         "year": 2023,
-        "score": 6.7,
-        "review_count": 5,
+        "score": 6.9,
+        "review_count": 6,
         "first_seen": "2026-12-23"
       },
       {
@@ -1340,87 +1390,127 @@
         "score": 7.7,
         "review_count": 5,
         "first_seen": "2026-10-07"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/absolute-wonder-woman-(2024)/24",
-        "series": "Absolute Wonder Woman",
-        "issue": "24",
-        "publisher": "DC Comics",
-        "year": 2024,
-        "score": 9.3,
-        "review_count": 8,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/flash-(2023)/37",
-        "series": "Flash",
-        "issue": "37",
-        "publisher": "DC Comics",
-        "year": 2023,
-        "score": 8.9,
-        "review_count": 5,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/marvel-comics/the-muppets-take-the-marvel-universe-(2026)/1",
-        "series": "The Muppets Take The Marvel Universe",
-        "issue": "1",
-        "publisher": "Marvel",
-        "year": 2026,
-        "score": 8.8,
-        "review_count": 5,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/marvel-comics/amazing-spider-man-(2025)/1000",
-        "series": "Amazing Spider-Man",
-        "issue": "1000",
-        "publisher": "Marvel",
-        "year": 2025,
-        "score": 8.5,
-        "review_count": 6,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/superman-father-of-tomorrow-(2026)/5",
-        "series": "Superman: Father of Tomorrow",
-        "issue": "5",
-        "publisher": "DC Comics",
-        "year": 2026,
-        "score": 8.6,
-        "review_count": 5,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/image-comics/void-rivals-(2023)/34",
-        "series": "Void Rivals",
-        "issue": "34",
-        "publisher": "Image Comics",
-        "year": 2023,
-        "score": 8.5,
-        "review_count": 5,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/marvel-comics/miles-morales-spider-man-(2026)/2",
-        "series": "Miles Morales: Spider-Man",
-        "issue": "2",
-        "publisher": "Marvel",
-        "year": 2026,
-        "score": 8.2,
-        "review_count": 6,
-        "first_seen": "2026-09-30"
       }
     ],
     "most-pulled": [
+      {
+        "url": "/comic-books/reviews/dc-comics/harley-quinn-(2021)/69",
+        "series": "Harley Quinn",
+        "issue": "69",
+        "publisher": "DC Comics",
+        "year": 2021,
+        "score": 6.7,
+        "review_count": 3,
+        "first_seen": "2026-12-30"
+      },
+      {
+        "url": "/comic-books/reviews/image-comics/hyde-street-(2024)/14",
+        "series": "Hyde Street",
+        "issue": "14",
+        "publisher": "Image Comics",
+        "year": 2024,
+        "score": 8.5,
+        "review_count": 2,
+        "first_seen": "2026-12-30"
+      },
+      {
+        "url": "/comic-books/reviews/titan-books/conan-the-barbarian-(2023)/38",
+        "series": "Conan The Barbarian",
+        "issue": "38",
+        "publisher": "Titan Books",
+        "year": 2023,
+        "score": 8.5,
+        "review_count": 2,
+        "first_seen": "2026-12-30"
+      },
+      {
+        "url": "/comic-books/reviews/marvel-comics/marc-spector-moon-knight-(2026)/11",
+        "series": "Marc Spector: Moon Knight",
+        "issue": "11",
+        "publisher": "Marvel",
+        "year": 2026,
+        "score": 8.6,
+        "review_count": 3,
+        "first_seen": "2026-12-30"
+      },
+      {
+        "url": "/comic-books/reviews/image-comics/feral-(2024)/29",
+        "series": "Feral",
+        "issue": "29",
+        "publisher": "Image Comics",
+        "year": 2024,
+        "score": 9.5,
+        "review_count": 2,
+        "first_seen": "2026-12-30"
+      },
+      {
+        "url": "/comic-books/reviews/image-comics/if-destruction-be-our-lot-(2026)/7",
+        "series": "If Destruction Be Our Lot",
+        "issue": "7",
+        "publisher": "Image Comics",
+        "year": 2026,
+        "score": 9.0,
+        "review_count": 2,
+        "first_seen": "2026-12-30"
+      },
+      {
+        "url": "/comic-books/reviews/dc-comics/zatanna-(2026)/9",
+        "series": "Zatanna",
+        "issue": "9",
+        "publisher": "DC Comics",
+        "year": 2026,
+        "score": 8.6,
+        "review_count": 6,
+        "first_seen": "2026-12-30"
+      },
+      {
+        "url": "/comic-books/reviews/marvel-comics/punisher-(2026)/12",
+        "series": "Punisher",
+        "issue": "12",
+        "publisher": "Marvel",
+        "year": 2026,
+        "score": 8.0,
+        "review_count": 2,
+        "first_seen": "2026-12-30"
+      },
+      {
+        "url": "/comic-books/reviews/marvel-comics/miles-morales-spider-man-(2026)/5",
+        "series": "Miles Morales: Spider-Man",
+        "issue": "5",
+        "publisher": "Marvel",
+        "year": 2026,
+        "score": 8.0,
+        "review_count": 3,
+        "first_seen": "2026-12-30"
+      },
+      {
+        "url": "/comic-books/reviews/image-comics/chainkata-(2026)/2",
+        "series": "Chainkata",
+        "issue": "2",
+        "publisher": "Image Comics",
+        "year": 2026,
+        "score": 7.8,
+        "review_count": 4,
+        "first_seen": "2026-12-30"
+      },
+      {
+        "url": "/comic-books/reviews/image-comics/hornsby-halo-(2024)/18",
+        "series": "Hornsby & Halo",
+        "issue": "18",
+        "publisher": "Image Comics",
+        "year": 2024,
+        "score": 8.7,
+        "review_count": 3,
+        "first_seen": "2026-12-30"
+      },
       {
         "url": "/comic-books/reviews/dc-comics/superman-(2023)/45",
         "series": "Superman",
         "issue": "45",
         "publisher": "DC Comics",
         "year": 2023,
-        "score": 8.5,
-        "review_count": 4,
+        "score": 8.7,
+        "review_count": 5,
         "first_seen": "2026-12-23"
       },
       {
@@ -1430,7 +1520,7 @@
         "publisher": "DC Comics",
         "year": 2024,
         "score": 9.6,
-        "review_count": 4,
+        "review_count": 7,
         "first_seen": "2026-12-23"
       },
       {
@@ -1449,8 +1539,8 @@
         "issue": "42",
         "publisher": "DC Comics",
         "year": 2023,
-        "score": 8.2,
-        "review_count": 2,
+        "score": 6.8,
+        "review_count": 3,
         "first_seen": "2026-12-23"
       },
       {
@@ -1459,8 +1549,8 @@
         "issue": "37",
         "publisher": "Image Comics",
         "year": 2023,
-        "score": 9.4,
-        "review_count": 1,
+        "score": 8.8,
+        "review_count": 3,
         "first_seen": "2026-12-23"
       },
       {
@@ -1469,8 +1559,8 @@
         "issue": "40",
         "publisher": "Marvel",
         "year": 2024,
-        "score": 8.5,
-        "review_count": 3,
+        "score": 7.8,
+        "review_count": 4,
         "first_seen": "2026-12-23"
       },
       {
@@ -1479,8 +1569,8 @@
         "issue": "40",
         "publisher": "DC Comics",
         "year": 2023,
-        "score": 6.7,
-        "review_count": 5,
+        "score": 6.9,
+        "review_count": 6,
         "first_seen": "2026-12-23"
       },
       {
@@ -1490,7 +1580,7 @@
         "publisher": "Marvel",
         "year": 2024,
         "score": 8.2,
-        "review_count": 2,
+        "review_count": 3,
         "first_seen": "2026-12-23"
       },
       {
@@ -1499,8 +1589,8 @@
         "issue": "26",
         "publisher": "DC Comics",
         "year": 2024,
-        "score": 8.3,
-        "review_count": 2,
+        "score": 7.9,
+        "review_count": 3,
         "first_seen": "2026-12-23"
       },
       {
@@ -1509,8 +1599,8 @@
         "issue": "1006",
         "publisher": "Marvel",
         "year": 2025,
-        "score": 7.5,
-        "review_count": 2,
+        "score": 7.1,
+        "review_count": 4,
         "first_seen": "2026-12-23"
       },
       {
@@ -1519,8 +1609,8 @@
         "issue": "40",
         "publisher": "DC Comics",
         "year": 2023,
-        "score": 8.8,
-        "review_count": 2,
+        "score": 9.1,
+        "review_count": 3,
         "first_seen": "2026-12-23"
       },
       {
@@ -1529,8 +1619,8 @@
         "issue": "10",
         "publisher": "Marvel",
         "year": 2026,
-        "score": 9.0,
-        "review_count": 4,
+        "score": 8.8,
+        "review_count": 6,
         "first_seen": "2026-12-23"
       },
       {
@@ -3012,136 +3102,6 @@
         "score": 9.1,
         "review_count": 3,
         "first_seen": "2026-10-07"
-      },
-      {
-        "url": "/comic-books/reviews/marvel-comics/uncanny-x-men-(2024)/36",
-        "series": "Uncanny X-Men",
-        "issue": "36",
-        "publisher": "Marvel",
-        "year": 2024,
-        "score": 9.7,
-        "review_count": 3,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/poison-ivy-(2022)/48",
-        "series": "Poison Ivy",
-        "issue": "48",
-        "publisher": "DC Comics",
-        "year": 2022,
-        "score": 7.8,
-        "review_count": 8,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/marvel-comics/x-men-(2024)/38",
-        "series": "X-Men",
-        "issue": "38",
-        "publisher": "Marvel",
-        "year": 2024,
-        "score": 7.7,
-        "review_count": 5,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/image-comics/geiger-(2024)/25",
-        "series": "Geiger",
-        "issue": "25",
-        "publisher": "Image Comics",
-        "year": 2024,
-        "score": 9.6,
-        "review_count": 4,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/marvel-comics/amazing-spider-man-(2025)/1000",
-        "series": "Amazing Spider-Man",
-        "issue": "1000",
-        "publisher": "Marvel",
-        "year": 2025,
-        "score": 8.5,
-        "review_count": 12,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/marvel-comics/fantastic-four-(2025)/17",
-        "series": "Fantastic Four",
-        "issue": "17",
-        "publisher": "Marvel",
-        "year": 2025,
-        "score": 8.1,
-        "review_count": 4,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/image-comics/the-rocketfellers-(2024)/14",
-        "series": "The Rocketfellers",
-        "issue": "14",
-        "publisher": "Image Comics",
-        "year": 2024,
-        "score": 8.7,
-        "review_count": 3,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/marvel-comics/wolverine-(2024)/28",
-        "series": "Wolverine",
-        "issue": "28",
-        "publisher": "Marvel",
-        "year": 2024,
-        "score": 6.1,
-        "review_count": 3,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/titan-books/conan-the-barbarian-(2023)/35",
-        "series": "Conan The Barbarian",
-        "issue": "35",
-        "publisher": "Titan Books",
-        "year": 2023,
-        "score": 8.1,
-        "review_count": 2,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/image-comics/feral-(2024)/26",
-        "series": "Feral",
-        "issue": "26",
-        "publisher": "Image Comics",
-        "year": 2024,
-        "score": 9.5,
-        "review_count": 3,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/vertigo/bleeding-hearts-(2026)/8",
-        "series": "Bleeding Hearts",
-        "issue": "8",
-        "publisher": "Vertigo",
-        "year": 2026,
-        "score": 9.1,
-        "review_count": 3,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/dc-comics/adventures-of-superman-book-of-el-(2025)/12",
-        "series": "Adventures of Superman: Book of El",
-        "issue": "12",
-        "publisher": "DC Comics",
-        "year": 2025,
-        "score": 9.1,
-        "review_count": 3,
-        "first_seen": "2026-09-30"
-      },
-      {
-        "url": "/comic-books/reviews/image-comics/the-forged-(2023)/13",
-        "series": "The Forged",
-        "issue": "13",
-        "publisher": "Image Comics",
-        "year": 2023,
-        "score": 8.0,
-        "review_count": 1,
-        "first_seen": "2026-09-30"
       }
     ]
   }
